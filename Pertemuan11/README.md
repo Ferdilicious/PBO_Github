@@ -303,12 +303,4 @@ Berdasarkan praktikum Pertemuan 11, dapat disimpulkan bahwa Exception Handling m
 Melalui lima latihan yang telah dikerjakan, dapat dipahami penggunaan try, catch, finally, throw, dan throws serta berbagai jenis exception yang sering terjadi. Dengan penerapan Exception Handling, program menjadi lebih terstruktur, mudah dipahami, dan mampu menangani kesalahan dengan lebih baik.
 
 ---
-
-## E. Teknologi yang Digunakan
-
-- Bahasa Pemrograman: Java
-- IDE: NetBeans / Visual Studio Code
-- JDK: Java Development Kit
-- Platform: GitHub
-
 **Praktikum Pemrograman Berorientasi Objek (PBO) – Pertemuan 11**
