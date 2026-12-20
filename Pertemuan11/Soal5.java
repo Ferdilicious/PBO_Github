@@ -1,5 +1,5 @@
-import java.util.Scanner;
 import java.util.InputMismatchException;
+import java.util.Scanner;
 
 
 public class Soal5 {
@@ -20,16 +20,15 @@ while (true) {
     System.out.println("Hasil pembagian: " + hasil);
     break;
 
-} catch (InputMismatchException e) {System.out.println("Input harus berupa angka!");
-sc.nextLine();
+    } catch (InputMismatchException e) {System.out.println("Input harus berupa angka!");
+    sc.nextLine();
 
-} catch (ArithmeticException e) {System.out.println("Tidak bisa membagi dengan nol!");
+    } catch (ArithmeticException e) {System.out.println("Tidak bisa membagi dengan nol!");
 
-} finally {System.out.println(
-"--- Proses pengecekan selesai ---");
-}
-}
+    } finally {System.out.println("--- Proses pengecekan selesai ---");
+        }
+    }
 
-sc.close();
+    sc.close();
     }
 }
